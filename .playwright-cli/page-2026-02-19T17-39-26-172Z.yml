@@ -1,0 +1,106 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "PDFForge" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: PDFForge
+      - navigation [ref=e7]:
+        - link "Compress" [ref=e8] [cursor=pointer]:
+          - /url: /compress-pdf
+        - link "Split" [ref=e9] [cursor=pointer]:
+          - /url: /split-pdf
+        - link "eSign" [ref=e10] [cursor=pointer]:
+          - /url: /esign-pdf
+        - link "Convert" [ref=e11] [cursor=pointer]:
+          - /url: /convert-pdf
+        - link "Blog" [ref=e12] [cursor=pointer]:
+          - /url: /blog
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e16]:
+        - heading "Free PDF Tools. No Signup Required." [level=1] [ref=e17]:
+          - text: Free PDF Tools.
+          - text: No Signup Required.
+        - paragraph [ref=e18]: All your PDF needs in one place. Compress, split, eSign, and convert files securely. Your privacy matters — we don't store your documents.
+      - generic [ref=e20]:
+        - heading "Choose Your Tool" [level=2] [ref=e21]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - img [ref=e26]
+            - heading "Compress PDF" [level=3] [ref=e30]
+            - paragraph [ref=e31]: Reduce PDF file size while maintaining quality. Perfect for email attachments and web uploads.
+            - link "Use Tool" [ref=e32] [cursor=pointer]:
+              - /url: /compress-pdf
+              - button "Use Tool" [ref=e33]
+          - generic [ref=e34]:
+            - img [ref=e37]
+            - heading "Split PDF" [level=3] [ref=e43]
+            - paragraph [ref=e44]: Extract specific pages or split a PDF into multiple files. Select pages easily.
+            - link "Use Tool" [ref=e45] [cursor=pointer]:
+              - /url: /split-pdf
+              - button "Use Tool" [ref=e46]
+          - generic [ref=e47]:
+            - img [ref=e50]
+            - heading "eSign PDF" [level=3] [ref=e55]
+            - paragraph [ref=e56]: Add signatures, initials, or text to your PDFs. Fill out forms electronically.
+            - link "Use Tool" [ref=e57] [cursor=pointer]:
+              - /url: /esign-pdf
+              - button "Use Tool" [ref=e58]
+          - generic [ref=e59]:
+            - img [ref=e62]
+            - heading "Convert PDF" [level=3] [ref=e67]
+            - paragraph [ref=e68]: Convert PDFs to Word, Excel, PowerPoint, and more. Or convert files to PDF.
+            - link "Use Tool" [ref=e69] [cursor=pointer]:
+              - /url: /convert-pdf
+              - button "Use Tool" [ref=e70]
+      - generic [ref=e72]:
+        - heading "Why PDFForge?" [level=2] [ref=e73]
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - heading "Fast" [level=3] [ref=e76]
+            - paragraph [ref=e77]: Process your files in seconds. No waiting around.
+          - generic [ref=e78]:
+            - heading "Secure" [level=3] [ref=e79]
+            - paragraph [ref=e80]: Your files are processed locally. We don't store them.
+          - generic [ref=e81]:
+            - heading "Free" [level=3] [ref=e82]
+            - paragraph [ref=e83]: No hidden fees. No subscriptions. Totally free forever.
+  - contentinfo [ref=e84]:
+    - generic [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - link "PDFForge" [ref=e88] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e89]: Free PDF tools that respect your privacy. No signup required. Process your files locally when possible.
+        - generic [ref=e90]:
+          - heading "Tools" [level=3] [ref=e91]
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - link "Compress PDF" [ref=e94] [cursor=pointer]:
+                - /url: /compress-pdf
+            - listitem [ref=e95]:
+              - link "Split PDF" [ref=e96] [cursor=pointer]:
+                - /url: /split-pdf
+            - listitem [ref=e97]:
+              - link "eSign PDF" [ref=e98] [cursor=pointer]:
+                - /url: /esign-pdf
+            - listitem [ref=e99]:
+              - link "Convert PDF" [ref=e100] [cursor=pointer]:
+                - /url: /convert-pdf
+        - generic [ref=e101]:
+          - heading "Company" [level=3] [ref=e102]
+          - list [ref=e103]:
+            - listitem [ref=e104]:
+              - link "Blog" [ref=e105] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e106]:
+              - link "Privacy" [ref=e107] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e108]:
+              - link "Terms" [ref=e109] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e110]:
+              - link "Contact" [ref=e111] [cursor=pointer]:
+                - /url: /contact
+      - paragraph [ref=e113]: © 2026 PDFForge. All rights reserved.
+  - alert [ref=e114]
