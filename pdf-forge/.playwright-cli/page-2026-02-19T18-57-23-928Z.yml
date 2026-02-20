@@ -1,0 +1,189 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "PDFForge" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: PDFForge
+      - navigation [ref=e7]:
+        - link "Compress" [ref=e8] [cursor=pointer]:
+          - /url: /compress-pdf
+        - link "Split" [ref=e9] [cursor=pointer]:
+          - /url: /split-pdf
+        - link "eSign" [ref=e10] [cursor=pointer]:
+          - /url: /esign-pdf
+        - link "Convert" [ref=e11] [cursor=pointer]:
+          - /url: /convert-pdf
+        - link "Blog" [ref=e12] [cursor=pointer]:
+          - /url: /blog
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e16]:
+        - heading "Convert PDF Files Online for Free" [level=1] [ref=e17]:
+          - text: Convert PDF Files
+          - text: Online for Free
+        - paragraph [ref=e18]: Convert PDF to JPG or PNG images, combine images into PDF, and more. Fast, secure, and completely free — all processing in your browser.
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - generic [ref=e24]: "1"
+            - generic [ref=e25]: Upload
+          - generic [ref=e27]:
+            - generic [ref=e28]: "2"
+            - generic [ref=e29]: Select
+          - generic [ref=e31]:
+            - generic [ref=e32]: "3"
+            - generic [ref=e33]: Configure
+          - generic [ref=e35]:
+            - generic [ref=e36]: "4"
+            - generic [ref=e37]: Download
+        - generic [ref=e39] [cursor=pointer]:
+          - img [ref=e41]
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Drag & drop files here
+            - paragraph [ref=e46]: or click to browse files
+            - paragraph [ref=e47]: "Supports: PDF, JPG, PNG, DOCX"
+            - paragraph [ref=e48]: Upload multiple images to combine into one PDF
+      - generic [ref=e50]:
+        - heading "How It Works" [level=2] [ref=e51]
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - img [ref=e55]
+            - heading "Upload Your File" [level=3] [ref=e58]
+            - paragraph [ref=e59]: Drag and drop or click to upload a PDF, JPG, PNG, or DOCX file.
+          - generic [ref=e60]:
+            - img [ref=e62]
+            - heading "Select Conversion" [level=3] [ref=e65]
+            - paragraph [ref=e66]: Choose your target format and configure quality, DPI, and page settings.
+          - generic [ref=e67]:
+            - img [ref=e69]
+            - heading "Convert" [level=3] [ref=e74]
+            - paragraph [ref=e75]: Click convert and watch the progress as your file is transformed.
+          - generic [ref=e76]:
+            - img [ref=e78]
+            - heading "Download Result" [level=3] [ref=e81]
+            - paragraph [ref=e82]: Download your converted file instantly. Multiple pages come as a ZIP.
+      - generic [ref=e84]:
+        - heading "Supported Conversions" [level=2] [ref=e85]
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - img [ref=e90]
+              - img [ref=e93]
+              - img [ref=e96]
+              - generic [ref=e100]: PDF → JPG
+            - paragraph [ref=e101]: Convert each PDF page to a high-quality JPG image
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - img [ref=e105]
+              - img [ref=e108]
+              - img [ref=e111]
+              - generic [ref=e115]: PDF → PNG
+            - paragraph [ref=e116]: Convert each PDF page to PNG with transparency support
+          - generic [ref=e117]:
+            - generic [ref=e118]:
+              - img [ref=e120]
+              - img [ref=e124]
+              - img [ref=e127]
+              - generic [ref=e130]: JPG → PDF
+            - paragraph [ref=e131]: Combine multiple JPG images into a single PDF file
+          - generic [ref=e132]:
+            - generic [ref=e133]:
+              - img [ref=e135]
+              - img [ref=e139]
+              - img [ref=e142]
+              - generic [ref=e145]: PNG → PDF
+            - paragraph [ref=e146]: Combine multiple PNG images into a single PDF file
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - img [ref=e150]
+              - img [ref=e153]
+              - img [ref=e156]
+              - generic [ref=e159]: PDF → DOCX
+              - generic [ref=e160]: Beta
+            - paragraph [ref=e161]: Convert PDF to editable Word document (Beta)
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - img [ref=e165]
+              - img [ref=e168]
+              - img [ref=e171]
+              - generic [ref=e174]: DOCX → PDF
+              - generic [ref=e175]: Beta
+            - paragraph [ref=e176]: Convert Word document to PDF (Beta)
+      - generic [ref=e178]:
+        - heading "Why Use PDFForge?" [level=2] [ref=e179]
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - img [ref=e183]
+            - heading "100% Private" [level=3] [ref=e185]
+            - paragraph [ref=e186]: PDF↔Image conversions happen entirely in your browser. Your files never leave your device.
+          - generic [ref=e187]:
+            - img [ref=e189]
+            - heading "Fast & Free" [level=3] [ref=e191]
+            - paragraph [ref=e192]: Client-side processing means instant results with no upload wait times.
+          - generic [ref=e193]:
+            - img [ref=e195]
+            - heading "Multiple Formats" [level=3] [ref=e200]
+            - paragraph [ref=e201]: Convert between PDF, JPG, PNG, and DOCX. Supports batch image-to-PDF.
+      - generic [ref=e203]:
+        - heading "Frequently Asked Questions" [level=2] [ref=e204]
+        - generic [ref=e205]:
+          - button "How do I convert a PDF to JPG?" [ref=e207] [cursor=pointer]:
+            - generic [ref=e208]: How do I convert a PDF to JPG?
+            - img [ref=e209]
+          - button "Can I convert multiple images to one PDF?" [ref=e212] [cursor=pointer]:
+            - generic [ref=e213]: Can I convert multiple images to one PDF?
+            - img [ref=e214]
+          - button "What DPI should I use for PDF to image conversion?" [ref=e217] [cursor=pointer]:
+            - generic [ref=e218]: What DPI should I use for PDF to image conversion?
+            - img [ref=e219]
+          - button "What is the difference between JPG and PNG output?" [ref=e222] [cursor=pointer]:
+            - generic [ref=e223]: What is the difference between JPG and PNG output?
+            - img [ref=e224]
+          - button "Can I convert only specific pages of a PDF?" [ref=e227] [cursor=pointer]:
+            - generic [ref=e228]: Can I convert only specific pages of a PDF?
+            - img [ref=e229]
+          - button "Why is DOCX conversion marked as Beta?" [ref=e232] [cursor=pointer]:
+            - generic [ref=e233]: Why is DOCX conversion marked as Beta?
+            - img [ref=e234]
+          - button "Are my files private and secure?" [ref=e237] [cursor=pointer]:
+            - generic [ref=e238]: Are my files private and secure?
+            - img [ref=e239]
+  - contentinfo [ref=e241]:
+    - generic [ref=e242]:
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - link "PDFForge" [ref=e245] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e246]: Free PDF tools that respect your privacy. No signup required. Process your files locally when possible.
+        - generic [ref=e247]:
+          - heading "Tools" [level=3] [ref=e248]
+          - list [ref=e249]:
+            - listitem [ref=e250]:
+              - link "Compress PDF" [ref=e251] [cursor=pointer]:
+                - /url: /compress-pdf
+            - listitem [ref=e252]:
+              - link "Split PDF" [ref=e253] [cursor=pointer]:
+                - /url: /split-pdf
+            - listitem [ref=e254]:
+              - link "eSign PDF" [ref=e255] [cursor=pointer]:
+                - /url: /esign-pdf
+            - listitem [ref=e256]:
+              - link "Convert PDF" [ref=e257] [cursor=pointer]:
+                - /url: /convert-pdf
+        - generic [ref=e258]:
+          - heading "Company" [level=3] [ref=e259]
+          - list [ref=e260]:
+            - listitem [ref=e261]:
+              - link "Blog" [ref=e262] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e263]:
+              - link "Privacy" [ref=e264] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e265]:
+              - link "Terms" [ref=e266] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e267]:
+              - link "Contact" [ref=e268] [cursor=pointer]:
+                - /url: /contact
+      - paragraph [ref=e270]: © 2026 PDFForge. All rights reserved.
+  - alert [ref=e271]
